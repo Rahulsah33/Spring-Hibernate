@@ -16,11 +16,11 @@
         </property>
 
         <property name="hibernate.connection.username">
-           root
+           {// Your-SQL-UserName}
         </property>
 
         <property name="hibernate.connection.password">
-           rahul123
+            {//Your-SQL-Password}
         </property>
 
         <!-- REQUIRED for getCurrentSession() -->
